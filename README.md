@@ -1,4 +1,6 @@
 # Autonomous Industrial Agentic RAG, Governed SQL & FinOps Platform
+
+> **Independent personal project.** Built on my own initiative as a student. It was not commissioned by, done for, affiliated with or endorsed by any company or organisation named here. Company data is from public sources or is synthetic.
 > Built around **a fictional integrated steel plant ("Northwind Steel"); every document, user and figure is synthetic**  
 > Follows design patterns from **Azure AI Foundry / Azure OpenAI, Semantic Kernel Multi-Agent Orchestration, OpenTelemetry GenAI & Entra ID Security Standards**
 
