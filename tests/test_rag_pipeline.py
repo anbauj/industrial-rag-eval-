@@ -27,7 +27,7 @@ from src.agents import GovernedPlantDatabase, SemanticKernelAgentOrchestrator
 from src.telemetry import OpenTelemetryFinOpsTracer, EntraIDAuthValidator
 from evals.eval_suite import RAGEvaluator
 
-DOC_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "arcelormittal_sop.md")
+DOC_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "steel_plant_sop.md")
 
 
 @pytest.fixture

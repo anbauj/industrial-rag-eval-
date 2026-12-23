@@ -16,12 +16,12 @@ from src.agents import SemanticKernelAgentOrchestrator
 from src.telemetry import OpenTelemetryFinOpsTracer, EntraIDAuthValidator
 from evals.eval_suite import run_full_eval_suite
 
-DOC_PATH = os.path.join(PROJECT_ROOT, "data", "arcelormittal_sop.md")
+DOC_PATH = os.path.join(PROJECT_ROOT, "data", "steel_plant_sop.md")
 
 
 def main():
     print("=" * 84)
-    print("   ARCELORMITTAL INDUSTRIAL AGENTIC RAG, SQL FUNCTION CALLING & FINOPS PLATFORM  ")
+    print("   NORTHWIND STEEL (FICTIONAL) INDUSTRIAL AGENTIC RAG, SQL FUNCTION CALLING & FINOPS PLATFORM  ")
     print("   Stack: Semantic Kernel | Azure AI Search | OpenTelemetry | Entra ID | Evals   ")
     print("=" * 84)
 

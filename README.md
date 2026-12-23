@@ -1,11 +1,11 @@
 # Autonomous Industrial Agentic RAG, Governed SQL & FinOps Platform
-> Designed for **ArcelorMittal Global Business & Technologies**  
-> Complies with **Azure AI Foundry / Azure OpenAI, Semantic Kernel Multi-Agent Orchestration, OpenTelemetry GenAI & Entra ID Security Standards**
+> Built around **a fictional integrated steel plant ("Northwind Steel"); every document, user and figure is synthetic**  
+> Follows design patterns from **Azure AI Foundry / Azure OpenAI, Semantic Kernel Multi-Agent Orchestration, OpenTelemetry GenAI & Entra ID Security Standards**
 
 ---
 
 ## Executive Overview
-An enterprise-grade **Autonomous Multi-Agent & Retrieval-Augmented Generation (RAG)** platform engineered for heavy industrial primary steelmaking (Blast Furnace #4 & BOF units). It bridges **unstructured SOP manuals (`AM-SOP-BF-402`)** with **governed relational SQL plant telemetry**, **deterministic tool execution**, **Prompt Shield content safety**, **OpenTelemetry FinOps cost observability**, and **Microsoft Entra ID JWT Role-Based Access Control (RBAC)**.
+An enterprise-grade **Autonomous Multi-Agent & Retrieval-Augmented Generation (RAG)** platform engineered for heavy industrial primary steelmaking (Blast Furnace #4 & BOF units). It bridges **unstructured SOP manuals (`NS-SOP-BF-402`)** with **governed relational SQL plant telemetry**, **deterministic tool execution**, **Prompt Shield content safety**, **OpenTelemetry FinOps cost observability**, and **Microsoft Entra ID JWT Role-Based Access Control (RBAC)**.
 
 ### 5 Core Architectural Pillars (Option A Unified Flagship):
 1. **Multi-Agent Orchestrator & Governed SQL Function Calling (`src/agents.py`)**:
@@ -42,7 +42,7 @@ industrial-rag-eval/
 ├── .github/workflows/
 │   └── ci.yml                   # Automated GitHub Actions CI/CD pipeline (pytest + evals)
 ├── data/
-│   └── arcelormittal_sop.md     # Primary Blast Furnace & BOF Steelmaking SOP (AM-SOP-BF-402)
+│   └── steel_plant_sop.md     # Primary Blast Furnace & BOF Steelmaking SOP (NS-SOP-BF-402)
 ├── src/
 │   ├── retriever.py             # Semantic Markdown Chunker & Hybrid Vector + BM25 Index
 │   ├── guardrails.py            # Azure Prompt Shield & LOTO Safety Guardrail Filter

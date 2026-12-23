@@ -19,7 +19,7 @@ class IndustrialRAGEngine:
     def _initialize_index(self):
         with open(self.doc_path, "r", encoding="utf-8") as f:
             content = f.read()
-        chunks = TextChunker.chunk_markdown(content, doc_name="AM-SOP-BF-402")
+        chunks = TextChunker.chunk_markdown(content, doc_name="NS-SOP-BF-402")
         self.retriever.build_index(chunks)
 
     def query(self, user_query: str, top_k: int = 2) -> Dict[str, Any]:

@@ -103,13 +103,13 @@ class EntraIDAuthValidator:
     """
     VALID_TOKENS = {
         "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IkFSLUVOVFJBLTAxIn0.PLANT_OPERATOR_RBAC": {
-            "sub": "emp-88412@arcelormittal.com",
+            "sub": "emp-88412@northwind-steel.example",
             "name": "Senior Blast Furnace Controller",
             "roles": ["PlantOperator", "AgentExecutor", "SOPReader"],
             "tenant_id": "am-global-tenant-9941-eu"
         },
         "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IkFSLUVOVFJBLTAyIn0.READ_ONLY_AUDITOR": {
-            "sub": "auditor-104@arcelormittal.com",
+            "sub": "auditor-104@northwind-steel.example",
             "name": "Compliance Auditor",
             "roles": ["SOPReader"],
             "tenant_id": "am-global-tenant-9941-eu"

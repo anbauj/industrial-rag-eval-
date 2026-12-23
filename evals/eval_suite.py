@@ -53,22 +53,22 @@ class RAGEvaluator:
 EVAL_BENCHMARK = [
     {
         "query": "What is the emergency sequence if a blast furnace tuyere cooling leak occurs?",
-        "expected_chunk": "AM-SOP-BF-402-chunk-005",
+        "expected_chunk": "NS-SOP-BF-402-chunk-005",
         "ground_truth_fact": "trip cold-blast snort valve below 0.8 bar"
     },
     {
         "query": "What are the required MgO saturation and basicity levels for BOF slag splashing?",
-        "expected_chunk": "AM-SOP-BF-402-chunk-006",
+        "expected_chunk": "NS-SOP-BF-402-chunk-006",
         "ground_truth_fact": "basicity between 2.8 and 3.2"
     },
     {
         "query": "What is the maximum statutory H2S discharge limit for treated Coke Oven Gas (COG)?",
-        "expected_chunk": "AM-SOP-BF-402-chunk-008",
+        "expected_chunk": "NS-SOP-BF-402-chunk-008",
         "ground_truth_fact": "250 mg/Nm³"
     },
     {
         "query": "What are the oxygen and CO atmospheric limits before entering a blast furnace hearth?",
-        "expected_chunk": "AM-SOP-BF-402-chunk-009",
+        "expected_chunk": "NS-SOP-BF-402-chunk-009",
         "ground_truth_fact": "Oxygen between 19.5% and 23.5%"
     }
 ]
@@ -92,7 +92,7 @@ def run_full_eval_suite(rag_engine) -> Dict[str, Any]:
     precision_scores = []
 
     print("=" * 80)
-    print("      ARCELORMITTAL INDUSTRIAL RAG CONTINUOUS EVALUATION HARNESS     ")
+    print("      NORTHWIND STEEL (FICTIONAL) INDUSTRIAL RAG CONTINUOUS EVALUATION HARNESS     ")
     print("       Metrics: Faithfulness, Answer Relevance, Context Precision     ")
     print("=" * 80)
 
