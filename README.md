@@ -7,7 +7,7 @@
 ---
 
 ## Executive Overview
-An enterprise-grade **Autonomous Multi-Agent & Retrieval-Augmented Generation (RAG)** platform engineered for heavy industrial primary steelmaking (Blast Furnace #4 & BOF units). It bridges **unstructured SOP manuals (`NS-SOP-BF-402`)** with **governed relational SQL plant telemetry**, **deterministic tool execution**, **Prompt Shield content safety**, **OpenTelemetry FinOps cost observability**, and **Microsoft Entra ID JWT Role-Based Access Control (RBAC)**.
+An enterprise-grade **Autonomous Multi-Agent & Retrieval-Augmented Generation (RAG)** platform engineered for heavy industrial primary steelmaking (Blast Furnace #4 & BOF units). It bridges **unstructured SOP manuals (`NS-SOP-BF-402`)** with **governed relational SQL plant telemetry**, **deterministic tool execution**, **Prompt Shield content safety**, **OpenTelemetry FinOps cost observability**, and **simulated role-based access control modelled on Microsoft Entra ID**. It is plain Python: it follows the patterns of the Microsoft and OpenTelemetry products named below but does not use or connect to them.
 
 ### 5 Core Architectural Pillars (Option A Unified Flagship):
 1. **Multi-Agent Orchestrator & Governed SQL Function Calling (`src/agents.py`)**:
